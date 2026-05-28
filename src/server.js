@@ -10,6 +10,7 @@ import cardsRouter from './routes/cards.routes.js'
 import savingsRouter from './routes/savings.routes.js'
 import budgetsRouter from './routes/budgets.routes.js'
 import notificationsRouter from './routes/notifications.routes.js'
+import ratesRouter from './routes/rates.routes.js'
 import { initializeDatabase } from './db/init.js'
 import { seedAdminUser } from './db/seed.js'
 
@@ -106,6 +107,7 @@ app.use('/api', cardsRouter)
 app.use('/api', savingsRouter)
 app.use('/api', budgetsRouter)
 app.use('/api', notificationsRouter)
+app.use('/api', ratesRouter)
 
 app.use('/api', (_, res) => {
   res.status(404).json({ message: 'Endpoint no encontrado' })
